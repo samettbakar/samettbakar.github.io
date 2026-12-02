@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Samet Bakar | AI Solutions Architect | Supply Chain & Commercial Planning</title>
+<title>Samet Bakar | AI Solutions Architect | Supply Chain & S&amp;OP | Pilot to Production</title>
 <meta name="description" content="I bring 10+ years of planning depth to AI workflows built to run inside the operation, with people kept on the decisions a model should not make alone.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Samet Bakar | AI Solutions Architect | Supply Chain & Commercial Planning">
+<meta property="og:title" content="Samet Bakar | AI Solutions Architect | Supply Chain & S&amp;OP | Pilot to Production">
 <meta property="og:description" content="I bring 10+ years of planning depth to AI workflows built to run inside the operation, with people kept on the decisions a model should not make alone.">
 <meta property="og:url" content="https://samettbakar.github.io/">
 <meta property="og:image" content="https://samettbakar.github.io/assets/og-image.jpg">
@@ -19,7 +19,7 @@
 <div class="wrap hero-grid">
 <div class="hero-text">
 <h1>Samet Bakar</h1>
-<p class="role">AI Solutions Architect | Supply Chain &amp; Commercial Planning</p>
+<p class="role">AI Solutions Architect | Supply Chain &amp; S&amp;OP | Pilot to Production</p>
 <p class="lead"><strong>I bring 10+ years of planning depth to AI workflows built to run inside the operation, with people kept on the decisions a model should not make alone.</strong></p>
 </div>
 <img class="photo" src="assets/photo.webp" alt="Line drawing portrait of Samet Bakar" width="320" height="320">
@@ -35,7 +35,7 @@
 </ul>
 <p class="note"><em>Planning track record from 10+ years in retail and FMCG; this is the base my AI work builds on.</em></p>
 <nav aria-label="Sections" class="cta"><a href="#selected-ai-work">Selected AI Work</a> · <a href="#experience">Experience</a> · <a href="#contact">Contact</a></nav>
-<p class="cta"><a class="btn" href="assets/Samet_Bakar_AI_Portfolio_EN.pdf" download>Download CV</a></p>
+<p class="cta btn-row"><a class="btn" href="assets/Samet_Bakar_Portfolio_Pro_EN.pdf" target="_blank" rel="noopener">Portfolio (EN)</a><a class="btn" href="assets/Samet_Bakar_Portfolio_Pro_TR.pdf" target="_blank" rel="noopener">Portfolyo (TR)</a><a class="btn" href="assets/Samet_Bakar_Portfolyo_TR.pdf" target="_blank" rel="noopener">Kişisel Portfolyo (TR)</a></p>
 </div>
 </header>
 <main>
@@ -68,7 +68,17 @@
 <p><em>Each case: problem, what I built, stage.</em></p>
 
 <article class="card">
-<h3>1. supply-chain-case: apparel strategy cases <span class="status-tag status-design">design</span></h3>
+<h3>1. Hidden demand in planning parameters <span class="status-tag status-design">prototype</span></h3>
+<ul>
+<li><strong>Problem:</strong> A planner enters 120 in the forecast; the system brakes it to 110. The rest is written into stock days, safety stock or lead time, which FVA never sees.</li>
+<li><strong>What I built:</strong> A SENSE sub-agent: a parameter-tracking layer on top of FVA that measures every increase over 2 weeks, gives a justified / harmful verdict and its own quantity recommendation.</li>
+<li><strong>Result:</strong> On open retail data from 40 stores (Mendeley; sales, stock and prices real, parameter changes simulated), none of 184 increases sold extra units within 2 weeks; 160 units ≈ $7,275 tied up on the shelf.</li>
+<li><strong>Link:</strong> <a href="https://github.com/samettbakar/sense-parameter-agent">sense-parameter-agent</a></li>
+</ul>
+</article>
+
+<article class="card">
+<h3>2. supply-chain-case: apparel strategy cases <span class="status-tag status-design">design</span></h3>
 <ul>
 <li><strong>Problem:</strong> A womenswear planner needs to align price, assortment, production capacity and sales channels with uncertain demand, and manage stock risk and cash.</li>
 <li><strong>What I built:</strong> Two apparel strategy cases: a DTC womenswear strategy (Brand X) and an operating-model strategy (TGIF).</li>
@@ -78,7 +88,7 @@
 </article>
 
 <article class="card">
-<h3>2. Forecast error, bias and FVA measurement <span class="status-tag status-design">design</span></h3>
+<h3>3. Forecast error, bias and FVA measurement <span class="status-tag status-design">design</span></h3>
 <ul>
 <li><strong>Problem:</strong> Planners override statistical forecasts often; without measurement, no one knows whether those overrides help.</li>
 <li><strong>What I built:</strong> A time-series forecasting skill, an automated monitoring step and an FVA table that measures model error and bias.</li>
@@ -89,7 +99,7 @@
 </article>
 
 <article class="card">
-<h3>3. AI Markdown &amp; Clearance Simulator <span class="status-tag status-design">design</span></h3>
+<h3>4. AI Markdown &amp; Clearance Simulator <span class="status-tag status-design">design</span></h3>
 <ul>
 <li><strong>Problem:</strong> Excess stock has four exits (sell, transfer, discount, export) and each one returns different cash.</li>
 <li><strong>What I built:</strong> A simulator that splits excess stock by SKU across those four routes and shows the cash each pricing scenario returns.</li>
@@ -99,7 +109,7 @@
 </article>
 
 <article class="card">
-<h3>4. EU compliance: CBAM data bridge and EmpCo green-claims audit <span class="status-tag status-design">design</span></h3>
+<h3>5. EU compliance: CBAM data bridge and EmpCo green-claims audit <span class="status-tag status-design">design</span></h3>
 <ul>
 <li><strong>Problem:</strong> EU importers now ask their non-EU suppliers, including Turkish exporters, for verifiable embedded-emissions data (CBAM definitive period since 1 Jan 2026), and environmental claims must be substantiated under EmpCo (Directive (EU) 2024/825, applies from 27 Sep 2026). Both need evidence work, not just advice.</li>
 <li><strong>What I built:</strong> Two service designs with AI-assisted workflows: for CBAM, facility data preparation and verifier-ready evidence files; for EmpCo, claim inventory, risk rating, rewrite suggestions and an evidence checklist. Neither gives legal opinions, verification or guarantees. Legal review stays outside scope.</li>
