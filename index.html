@@ -68,11 +68,12 @@
 <p><em>Each case: problem, what I built, stage.</em></p>
 
 <article class="card">
-<h3>1. Decision Audit System: stock increases hidden in planning settings <span class="status-tag status-design">prototype</span></h3>
+<h3>1. Decision Audit System: did the stock decision pay off? <span class="status-tag status-design">prototype</span></h3>
 <ul>
-<li><strong>Problem:</strong> A planner enters 120 in the forecast; the system brakes it to 110. The rest is written into stock days, safety stock or lead time, which FVA never sees.</li>
-<li><strong>What I built:</strong> My own independent project: a parameter-tracking layer on top of FVA that measures every increase over 2 weeks, gives a justified / harmful verdict and its own quantity recommendation.</li>
-<li><strong>Result:</strong> On open retail data from 40 stores (Mendeley; sales, stock and prices real, parameter changes simulated), none of 184 increases sold extra units within 2 weeks; 160 units ≈ $7,275 tied up on the shelf.</li>
+<li><strong>Problem:</strong> A planner enters 120 in the forecast; the system brakes it to 110. It records the change, but not whether the written reason is true or whether the change brought sales. The planner can also write the rest into another setting, such as safety stock or days of cover, where the forecast report doesn't show it.</li>
+<li><strong>What I built:</strong> My own independent project, built with AI coding tools (Python, SQL, RAG, MCP, Gemini API). It compares forecasts with actual sales, finds increases written into other settings, checks the written reason against meeting notes and emails, follows each increase for two weeks and shows its profit or loss in dollars. A person makes the final decision.</li>
+<li><strong>AI test:</strong> On 56 cases written for the test, the AI model I chose was right in 55 on the first run; fixed rules without AI were right in 26.</li>
+<li><strong>Cost test:</strong> On 36 weeks of public data from 40 footwear and apparel stores (sales, stock, cost and price real; 184 stock increases added for the test), none brought extra sales within two weeks. 112 never reached a store; the 72 that did added 160 unsold units and tied up $7,275 at purchase cost.</li>
 <li><strong>Data:</strong> Jimmy Smith, "Retail Transactions and Stocks Data", Mendeley Data, <a href="https://doi.org/10.17632/27x8mjm8k4.1">CC BY 4.0</a>.</li>
 <li><strong>Link:</strong> <a href="https://github.com/samettbakar/decision-audit-system">decision-audit-system</a></li>
 </ul>
