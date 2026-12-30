@@ -25,9 +25,9 @@ h3{font-weight:700;font-size:1.1875rem;line-height:1.3}
 .top .wrap{display:flex;align-items:center;gap:1.75rem;min-height:3.5rem}
 .brand{margin-right:auto;color:inherit;text-decoration:none;line-height:1.25}
 .brand b{font-weight:720}
-.brand span{color:var(--steel);margin-left:.6rem}
+.brand span{display:block;color:var(--steel);font-size:.875rem}
 .top nav{display:flex;gap:1.5rem}
-.top nav a{color:inherit;text-decoration:none;font-size:.9375rem}
+.top nav a{color:inherit;text-decoration:none;font-size:.9375rem;white-space:nowrap}
 .top nav a:hover{text-decoration:underline}
 .lang{display:flex;border:1px solid var(--shelf);border-radius:4px;overflow:hidden;font-size:.875rem;flex:none}
 .lang a{padding:.35rem .75rem;color:inherit;text-decoration:none}
@@ -135,7 +135,6 @@ footer .credits{margin-top:2.75rem;padding-top:1.25rem;border-top:1px solid #3b4
 @media (max-width:42rem){
 body{font-size:1rem}
 .wrap{padding:0 1.125rem}
-.brand span{display:block;margin:0;font-size:.875rem}
 .hero-grid{grid-template-columns:minmax(0,1fr)}
 .hero-text{padding-bottom:1rem}
 .lead{font-size:1.125rem}

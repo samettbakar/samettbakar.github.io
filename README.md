@@ -1,4 +1,4 @@
-# Samet Bakar, Senior AI Engineer & AI Solutions Architect
+# Samet Bakar, Senior AI Engineer & AI Solutions Architect | AI Agents, LLM, RAG, Python
 
 **[samettbakar.github.io](https://samettbakar.github.io/)** | [Türkçe](#türkçe)
 
