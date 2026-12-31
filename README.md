@@ -10,7 +10,7 @@ I have 10+ years in retail planning, supply chain and sales operations across 35
 
 | System | What it does | Result |
 |---|---|---|
-| **Decision Audit System, fashion retail** ([live system](https://samettbakar.github.io/decision-audit-system/), [project](https://github.com/samettbakar/decision-audit-system)) | Checks the reason behind a stock increase with hybrid RAG and shows its profit or loss. A person decides. | 55 of 56 synthetic test cases right; fixed rules alone got 26 |
+| **Decision Audit System, fashion retail** ([live system](https://samettbakar.github.io/decision-audit-system/), [project](https://github.com/samettbakar/decision-audit-system)) | Checks the reason behind a stock increase with hybrid RAG and shows its profit or loss. A person decides. | Ran on 36 weeks of real sales and stock data from 40 stores; in a separate test, 55 of 56 cases right, fixed rules alone got 26 |
 | **Decision Audit System, grocery** ([live system](https://samettbakar.github.io/decision-audit-system-fmcg/), [project](https://github.com/samettbakar/decision-audit-system-fmcg)) | Audits supermarket orders against what the store needed. | 5,148 of 39,469 real orders above the need; 3.4% less average stock in simulation, profit almost unchanged |
 | **SENSE** | My multi-agent system. A reviewer agent checks every output and nothing goes out without my approval. | In use every day |
 
@@ -36,7 +36,7 @@ Perakendede 10+ yıl planlama, tedarik zinciri ve satış operasyonunda çalış
 
 | Sistem | Ne yapıyor | Sonuç |
 |---|---|---|
-| **Decision Audit System, moda perakendesi** ([canlı sistem](https://samettbakar.github.io/decision-audit-system/?lang=tr), [proje](https://github.com/samettbakar/decision-audit-system/blob/main/README.tr.md)) | Stok artışının gerekçesini hibrit RAG ile denetler, kâr veya zararını gösterir. Kararı insan verir. | 56 sentetik test vakasının 55'i doğru; yalnız sabit kurallar 26'da kaldı |
+| **Decision Audit System, moda perakendesi** ([canlı sistem](https://samettbakar.github.io/decision-audit-system/?lang=tr), [proje](https://github.com/samettbakar/decision-audit-system/blob/main/README.tr.md)) | Stok artışının gerekçesini hibrit RAG ile denetler, kâr veya zararını gösterir. Kararı insan verir. | 40 mağazanın 36 haftalık gerçek satış ve stok verisiyle çalıştı; ayrı bir testte 56 vakanın 55'i doğru, yalnız sabit kurallar 26'da kaldı |
 | **Decision Audit System, süpermarket** ([canlı sistem](https://samettbakar.github.io/decision-audit-system-fmcg/?lang=tr), [proje](https://github.com/samettbakar/decision-audit-system-fmcg)) | Süpermarket siparişlerini mağazanın gerçek ihtiyacıyla karşılaştırır. | 39.469 gerçek siparişin 5.148'i ihtiyacın üstünde; simülasyonda ortalama stok %3,4 düştü, kâr neredeyse aynı kaldı |
 | **SENSE** | Çok ajanlı sistemim. Denetçi ajan her çıktıyı kontrol eder, onayım olmadan hiçbir şey gönderilmez. | Her gün kullanıyorum |
 
